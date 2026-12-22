@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-11-06T01:49:05Z",
+ "generated_at": "2026-12-22T02:53:05Z",
  "plugins": [
   {
    "repo": "superdesigndev/treg",
@@ -521,8 +521,8 @@
    "desc": "Make any project AI-agent-ready in one command"
   },
   {
-   "repo": "Chang-Tong/dsh-import-agents",
-   "name": "dsh-import-agents",
+   "repo": "Chang-Tong/dsh-unified-context",
+   "name": "dsh-unified-context",
    "verdict": "pending",
    "stars": 19,
    "desc": "Import pi / opencode / codex / claude-code sessions, chat history, and agents into DeepSeek Harness — one-clic"
@@ -801,7 +801,7 @@
    "desc": "An agent-native MCP for composing, tuning, rendering, mixing, and auditing native VOCALOID3/4 projects — built"
   },
   {
-   "repo": "QIANLING-0831/dsh-memory-plus",
+   "repo": "QIANLING-0831/dsh-memory-pro",
    "name": "qianling-0831-dsh-memory-plus",
    "verdict": "ok",
    "stars": 11,
@@ -836,7 +836,7 @@
    "desc": "Portable Agent Skill for developing and auditing DeepSeek Harness plugins, with an optional profile-installabl"
   },
   {
-   "repo": "william-jin-cmu/dsh-evolve",
+   "repo": "williamjinq/dsh-evolve",
    "name": "dsh-evolve",
    "verdict": "pending",
    "stars": 11,
@@ -1144,7 +1144,7 @@
    "desc": "—"
   },
   {
-   "repo": "KLRSL/dsh-memory-layer",
+   "repo": "K-W7/dsh-memory-layer",
    "name": "klrsl-dsh-biomemory",
    "verdict": "ok",
    "stars": 6,
@@ -1641,7 +1641,7 @@
    "desc": "—"
   },
   {
-   "repo": "LeslieWylie/dsh-session-search-pro",
+   "repo": "YaoleWu/dsh-session-search-pro",
    "name": "lesliewylie-dsh-session-search-pro",
    "verdict": "ok",
    "stars": 4,
@@ -2481,8 +2481,8 @@
    "desc": "DSH plugin: agent-managed procedural memory — a skill_manage tool that lets the agent write, patch, disable an"
   },
   {
-   "repo": "goatliamia/dsh-trajectory-query",
-   "name": "goatliamia-dsh-trajectory-query",
+   "repo": "goatliamia/trajectory-tree",
+   "name": "trajectory-tree",
    "verdict": "pending",
    "stars": 2,
    "desc": "把 DSH 已保存的会话轨迹重新可达:3 个查询工具 + 1 条纪律的极薄历史查询层(不是 Memory)"
@@ -3251,7 +3251,7 @@
    "desc": "DSH DevKit: multimodal gallery + multi-agent supervision console (DeepSeek Harness dynamic Cordis plugin)"
   },
   {
-   "repo": "27Aaron/skills",
+   "repo": "27Aaron/Skills",
    "name": "27aaron-agent-toolkit",
    "verdict": "ok",
    "stars": 1,
@@ -4035,8 +4035,8 @@
    "desc": "插件管理器：插件档案库（清单/用途/工具/配置认知）+ 生命周期管理（创建/挂载/启停/卸载/配置），host 工具面 + 官方设置页「插件管理」tab"
   },
   {
-   "repo": "jonah791/dsh-agent-skill-forge",
-   "name": "jonah791-dsh-agent-skill-forge",
+   "repo": "jonah791/dsh-agent-memory-forge",
+   "name": "dsh-agent-memory-forge",
    "verdict": "ok",
    "stars": 1,
    "desc": "被动技能熔炉（Trace2Skill 思想落地）：后台采集会话轨迹索引（零 LLM 成本）+ 信号送达；蒸馏/合并/剪枝决策归爱丽丝；技能输出为 SKILL.md（DSH 技能目录原生可加载）"
@@ -4063,8 +4063,8 @@
    "desc": "—"
   },
   {
-   "repo": "kaiqiangh/dsh-workshpace-plugin",
-   "name": "kaiqiangh-dsh-workshpace-plugin",
+   "repo": "kk-ai-lab/dsh-workshpace-plugin",
+   "name": "dsh-workshpace-plugin",
    "verdict": "ok",
    "stars": 1,
    "desc": "Inspect the files an agent touched, review session artifacts, preview bounded content, and manage local Worksp"
@@ -4161,7 +4161,7 @@
    "desc": "A DeepSeek Harness plugin that fetches a public web page and returns its title and plain-text summary to the a"
   },
   {
-   "repo": "LeslieWylie/agent-loop-workflow",
+   "repo": "YaoleWu/agent-loop-workflow",
    "name": "agent-loop-workflow",
    "verdict": "ok",
    "stars": 1,
@@ -4994,8 +4994,8 @@
    "desc": "—"
   },
   {
-   "repo": "xinspark/dsh-better-session-title",
-   "name": "xinspark-dsh-better-session-title",
+   "repo": "xinspark/dsh-better-session-topbar",
+   "name": "dsh-better-session-topbar",
    "verdict": "ok",
    "stars": 1,
    "desc": "Better Session Title — replace the DSH session topbar title with a workspace/session breadcrumb: switch worksp"
@@ -5148,8 +5148,8 @@
    "desc": "手动或自动配置模型思考强度、上下文窗口、最大输出token"
   },
   {
-   "repo": "zylzyqzz/dsh-mobile-pwa",
-   "name": "zylzyqzz-dsh-mobile-pwa",
+   "repo": "zylzyqzz/dsbot",
+   "name": "dsbot",
    "verdict": "ok",
    "stars": 1,
    "desc": "Complete mobile PWA for DeepSeek Harness (DSH): secure remote access gateway + install-to-homescreen + offline"
@@ -6450,8 +6450,8 @@
    "desc": "—"
   },
   {
-   "repo": "lau4tin1/dsh-skill-router",
-   "name": "lau4tin1-dsh-skill-router",
+   "repo": "ttianyu2/dsh-skill-router",
+   "name": "dsh-skill-router",
    "verdict": "pending",
    "stars": 0,
    "desc": "An automatic skill router for deepseek harness"
@@ -6758,8 +6758,8 @@
    "desc": "—"
   },
   {
-   "repo": "morehao/ai-kit",
-   "name": "morehao-ai-kit",
+   "repo": "morehao/agent-skills",
+   "name": "agent-skills",
    "verdict": "ok",
    "stars": 0,
    "desc": "A collection of my skills."
@@ -9425,11 +9425,11 @@
    "desc": "暴露 run_python/run_node 工具，通过 stdin 执行代码返回 stdout/stderr/exit，含解释器路径配置卡 \\| Exposes run_python/run_node tools tha"
   },
   {
-   "repo": "morlay/dsh-plugin",
-   "name": "dsh-plugin",
+   "repo": "morlay/zephyr",
+   "name": "zephyr",
    "verdict": "incompatible",
    "stars": 9,
-   "desc": "better session 〔PR〕"
+   "desc": "better session"
   },
   {
    "repo": "whutzefengxie-ops/dsh-shadow-mind",
@@ -9558,7 +9558,7 @@
    "desc": "Session categories plugin for DeepSeek Harness"
   },
   {
-   "repo": "Jason-skd/dsh-session-fork",
+   "repo": "jh-skd/dsh-session-fork",
    "name": "jason-skd-dsh-session-fork",
    "verdict": "incompatible",
    "stars": 6,
@@ -9663,8 +9663,8 @@
    "desc": "Schedule and manage one-time and recurring Agent tasks in DeepSeek Harness"
   },
   {
-   "repo": "antonio-mastropaolo/dsh-anthropic-membership",
-   "name": "antonio-mastropaolo-dsh-anthropic-membership",
+   "repo": "antonio-mastropaolo/dsh-model-hub",
+   "name": "dsh-model-hub",
    "verdict": "incompatible",
    "stars": 4,
    "desc": "DeepSeek Harness plugin: Sign in with Claude Pro/Max (no API key)"
@@ -10699,7 +10699,7 @@
    "desc": "Thin bridge exposing the Govard CLI to DeepSeek Harness agents as tools."
   },
   {
-   "repo": "DecarbonizedGlucose/dsh-memory-note",
+   "repo": "caelum-z/dsh-memory-note",
    "name": "decarbonizedglucose-dsh-memory-note",
    "verdict": "incompatible",
    "stars": 1,
@@ -11112,8 +11112,8 @@
    "desc": "让 Agent 查询课程能力、清单知识点和本地学习者档案，辅助判断下一步学习"
   },
   {
-   "repo": "raktim-mondol/dsh-researchcraft",
-   "name": "raktim-mondol-dsh-researchcraft",
+   "repo": "raktim-mondol/academic-harness",
+   "name": "academic-harness",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "ResearchCraft as a DeepSeek Harness (DSH) profile plugin: research persona, scientific skills catalogue, livin"
@@ -11707,7 +11707,7 @@
    "desc": "Automatic plan-first role delegation for DeepSeek Harness with dependency-aware workers and final review"
   },
   {
-   "repo": "Haven-hvn/deepseek-harness-web3-agent-stack",
+   "repo": "openfilebot/openfilebot",
    "name": "haven-hvn-deepseek-harness-web3-agent-stack",
    "verdict": "incompatible",
    "stars": 0,
@@ -12582,8 +12582,8 @@
    "desc": "—"
   },
   {
-   "repo": "yuluo554/dsh-prompt-polisher",
-   "name": "yuluo554-dsh-prompt-polisher",
+   "repo": "yuluo554/traceproof",
+   "name": "traceproof",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Composer prompt-polisher button plugin for DeepSeek Harness (dsh): one-click draft rewrite, style presets, dua"
@@ -12869,7 +12869,7 @@
    "desc": "DSH Web GUI 桌面宠物插件（QQ 宠物形态）：右下角悬浮、可拖拽/投喂/玩耍的积累型伙伴"
   },
   {
-   "repo": "huiliyi37/dsh-tianshu-tui",
+   "repo": "Primordial-Order/dsh-tianshu-tui",
    "name": "dsh-tianshu-tui",
    "verdict": "pending",
    "stars": 285,
@@ -12883,8 +12883,8 @@
    "desc": "DeepSeek Harness 终极指南：快速入门、资源推荐、精选插件与实用工具 ｜The Ultimate Guide to DeepSeek Harness: QuickStart, Resources, Plug"
   },
   {
-   "repo": "xing-shuyin/pi-web-ui",
-   "name": "xing-shuyin-pi-web-ui",
+   "repo": "xing-shuyin/keel",
+   "name": "keel",
    "verdict": "ok",
    "stars": 259,
    "desc": "Just open your browser — get all your work done."
@@ -13366,7 +13366,7 @@
    "desc": "Chinese traditional colors as a DeepSeek Harness theme pack."
   },
   {
-   "repo": "william-jin-cmu/dsh-stickers",
+   "repo": "williamjinq/dsh-stickers",
    "name": "dsh-stickers",
    "verdict": "pending",
    "stars": 24,
@@ -14192,6 +14192,13 @@
    "desc": "服务器卡片仪表盘 for DeepSeek Harness — card dashboard (status/CPU/mem/disk) + one-click xterm terminal, better-sideba"
   },
   {
+   "repo": "nonentity303/dsh-drydock",
+   "name": "dsh-drydock",
+   "verdict": "ok",
+   "stars": 8,
+   "desc": "—"
+  },
+  {
    "repo": "omdsh-dev/dsh-science",
    "name": "dsh-science",
    "verdict": "pending",
@@ -14493,8 +14500,8 @@
    "desc": "Run multi-agent task pipelines on DSH like a team — plan, execute, review, and deliver code through a visual k"
   },
   {
-   "repo": "kui123456789/dsh-codex-workflow",
-   "name": "kui123456789-dsh-codex-workflow",
+   "repo": "sanqian-dev/dsh-codex-workflow",
+   "name": "dsh-codex-workflow",
    "verdict": "ok",
    "stars": 6,
    "desc": "DSH plugin that coordinates Codex planning and independent review while DSH executes."
@@ -16033,8 +16040,8 @@
    "desc": "Contribution research for agents: check repository guidance, related work, code context, and validation before"
   },
   {
-   "repo": "mux9056-bot/dsh-theme",
-   "name": "mux9056-bot-dsh-theme",
+   "repo": "xiabanxueai/dsh-theme",
+   "name": "dsh-theme",
    "verdict": "ok",
    "stars": 3,
    "desc": "DeepSeek Harness 主题插件 · 30 款即插即用主题（零依赖 DSH 客户端插件 + 独立 CSS）/ 30-theme pack for DeepSeek Harness web UI"
@@ -17818,8 +17825,8 @@
    "desc": "—"
   },
   {
-   "repo": "xiaoshihou514/dsh-tui",
-   "name": "xiaoshihou514-dsh-tui",
+   "repo": "xiaoshihou514/archived_dsh-tui",
+   "name": "archived_dsh-tui",
    "verdict": "ok",
    "stars": 2,
    "desc": "Deprecated"
@@ -18259,8 +18266,8 @@
    "desc": "—"
   },
   {
-   "repo": "aorucshiea/dsh-safe-tui",
-   "name": "aorucshiea-dsh-safe-tui",
+   "repo": "aorucshiea/dsh-safe-cli",
+   "name": "dsh-safe-cli",
    "verdict": "ok",
    "stars": 1,
    "desc": "DeepSeek Harness safe-mode recovery console: minimal TUI, history, repair, model/provider management"
@@ -18385,7 +18392,7 @@
    "desc": "Global keyboard shortcuts plugin for the DeepSeek Harness web GUI: ctx.shortcuts registry service + mod+l/mod+"
   },
   {
-   "repo": "Bobnemimimmi/dsh-always-status-bar",
+   "repo": "Bobnemimimmi/dsh-visible-action-row",
    "name": "bobnemimimmi-dsh-always-status-bar",
    "verdict": "ok",
    "stars": 1,
@@ -19834,8 +19841,8 @@
    "desc": "Moved to overact/dsh-statusline-plus — DeepSeek peak/off-peak indicator for DSH Web GUI (no longer maintained)"
   },
   {
-   "repo": "peach0x33a/dsh-deep-sleep",
-   "name": "peach0x33a-dsh-deep-sleep",
+   "repo": "0x33a/dsh-deep-sleep",
+   "name": "dsh-deep-sleep",
    "verdict": "ok",
    "stars": 1,
    "desc": "DSH plugin: swap the official web UI's in-progress status label \"Deep diving...\" for \"Deep sleep...\"."
@@ -20765,8 +20772,8 @@
    "desc": "—"
   },
   {
-   "repo": "yishengdaxiaonengjihui/dsh-poor-router",
-   "name": "yishengdaxiaonengjihui-dsh-poor-router",
+   "repo": "orchispring/dsh-poor-router",
+   "name": "dsh-poor-router",
    "verdict": "ok",
    "stars": 1,
    "desc": "Budget-LLM pool router for DeepSeek Harness: ledger, health tracking, Thompson-sampling failover across free-t"
@@ -21381,8 +21388,8 @@
    "desc": "The DSH productivity suite: plugins + agent skills for the DeepSeek Harness, installable in one command."
   },
   {
-   "repo": "angus-guo/dsh-deepseek-balance",
-   "name": "angus-guo-dsh-deepseek-balance",
+   "repo": "imgusguo/dsh-deepseek-balance",
+   "name": "dsh-deepseek-balance",
    "verdict": "ok",
    "stars": 0,
    "desc": "DeepSeek balance and session cost plugin for the dsh web GUI"
@@ -23775,8 +23782,8 @@
    "desc": "deepseek harness 插件 增加会话分组方式“树形”"
   },
   {
-   "repo": "sarfarazstark/dsh-material-file-icons",
-   "name": "sarfarazstark-dsh-material-file-icons",
+   "repo": "modersetech/dsh-material-file-icons",
+   "name": "dsh-material-file-icons",
    "verdict": "ok",
    "stars": 0,
    "desc": "Material Icon Theme file & folder icons for the DeepSeek Harness web GUI (dsh-better-sidebar) - 349 authentic"
@@ -24118,8 +24125,8 @@
    "desc": "DeepSeek Harness (dsh) plugin: browse http(s) pages in the right sidebar, beside the conversation."
   },
   {
-   "repo": "terrywangcode/dsh-mermaid-web",
-   "name": "terrywangcode-dsh-mermaid-web",
+   "repo": "terry-code-lab/dsh-mermaid-web",
+   "name": "dsh-mermaid-web",
    "verdict": "ok",
    "stars": 0,
    "desc": "DeepSeek Harness Web UI plugin for rendering Mermaid diagrams with zoom and a fullscreen workspace"
@@ -25637,8 +25644,8 @@
    "desc": "—"
   },
   {
-   "repo": "bruc3van/dsh-desktop",
-   "name": "bruc3van-dsh-desktop",
+   "repo": "bruc3van/dsmatrix",
+   "name": "dsmatrix",
    "verdict": "incompatible",
    "stars": 93,
    "desc": "一款主打安全且更尊重开发者的开源 DeepSeek Harness 桌面客户端"
@@ -25931,8 +25938,8 @@
    "desc": "Use dsh via grok-build's TUI."
   },
   {
-   "repo": "evoelsewhere/evoflux",
-   "name": "evoelsewhere-evoflux",
+   "repo": "evoelsewhere/evo-harness",
+   "name": "evo-harness",
    "verdict": "incompatible",
    "stars": 11,
    "desc": "Evoflux is an open-source, local-first workspace where AI agents build software, conduct deep research, automa"
@@ -27429,8 +27436,8 @@
    "desc": "DeepSeek Harness Web GUI 的完整 Git 管理插件，形态为一个可折叠的悬浮面板， 实时跟随当前会话的工作区——在侧边栏点击不同的会话/工作区，面板会瞬间 重新绑定到对应仓库"
   },
   {
-   "repo": "xiangrui979/foresight",
-   "name": "xiangrui979-foresight",
+   "repo": "dawn-471/foresight",
+   "name": "foresight",
    "verdict": "incompatible",
    "stars": 2,
    "desc": "ForeSight: a temporal-aspect long-term memory plugin for DeepSeek Harness (dsh)"
@@ -27513,8 +27520,8 @@
    "desc": "Plugin insight center — one answer to 哪些值得装: plugin_guide (needs), recipe (environments), plugin_rank (health"
   },
   {
-   "repo": "937862061/dsh-project-workbench",
-   "name": "937862061-dsh-project-workbench",
+   "repo": "nobugd/dsh-project-workbench",
+   "name": "dsh-project-workbench",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "DeepSeek Harness Web 本地项目工作台：按项目、需求组和会话管理原生对话，并以渐进式共享记忆自动衔接组内上下文"
@@ -28388,8 +28395,8 @@
    "desc": "—"
   },
   {
-   "repo": "xingyingyuzhui/dsh-vision-bench",
-   "name": "xingyingyuzhui-dsh-vision-bench",
+   "repo": "xingyingyuzhui/dsh-corn-bench",
+   "name": "dsh-corn-bench",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "DSH plugin: Vision bench — Keil debug and Modbus HMI in the session view"
@@ -28724,7 +28731,7 @@
    "desc": "可移植的 DSH/Cordis 主题插件：内置配色浏览、预览、应用与持久化；DeepSeek Harness Desktop 预装"
   },
   {
-   "repo": "Cinnamobot/dsh-nothing-skin",
+   "repo": "shafuneko/dsh-nothing-skin",
    "name": "cinnamobot-dsh-nothing-skin",
    "verdict": "incompatible",
    "stars": 0,
@@ -29305,8 +29312,8 @@
    "desc": "—"
   },
   {
-   "repo": "omdsh-dev/dsh-tui",
-   "name": "omdsh-dev-dsh-tui",
+   "repo": "omdsh-dev/dsh-turtle-ui",
+   "name": "dsh-turtle-ui",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Terminal UI front door for DeepSeek Harness (dsh) — Cordis plugin over pi-tui: transcript, tool cards, overlay"
@@ -29613,8 +29620,8 @@
    "desc": "DSH auto-update plugin — detects official deepseek-ai/deepseek-harness releases, one-click npm upgrade + auto"
   },
   {
-   "repo": "wujiahaocoder/dsh-delete-session-plugin",
-   "name": "wujiahaocoder-dsh-delete-session-plugin",
+   "repo": "jhashexcoder/dsh-delete-session-plugin",
+   "name": "dsh-delete-session-plugin",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Adds a Delete-session action to the DeepSeek Harness sidebar three-dot menu (dsh 0.1.0-rc.6)"
@@ -30012,7 +30019,7 @@
    "desc": "—"
   },
   {
-   "repo": "ZSeven-W/openpencil",
+   "repo": "ZSeven-W/op-studio",
    "name": "zseven-w-openpencil",
    "verdict": "pending",
    "stars": 6063,
@@ -30789,11 +30796,11 @@
    "desc": "An Emacs client for DeepSeek Harness"
   },
   {
-   "repo": "william-jin-cmu/dsh-vision",
-   "name": "william-jin-cmu-dsh-vision",
+   "repo": "williamjinq/dsh-vision",
+   "name": "dsh-vision",
    "verdict": "ok",
    "stars": 30,
-   "desc": "dsh 插件：给纯文本 DeepSeek 加视觉——view_image 工具桥接任意 OpenAI 兼容 VLM（默认智谱免费档，实测 4 厂商 10 模型）"
+   "desc": "dsh 插件：给纯文本 DeepSeek 加视觉——view_image 工具桥接任意 OpenAI 兼容 VLM（默认智谱免费档，实测 4 厂商 10 模型） 〔PR〕"
   },
   {
    "repo": "magian1127/deepseek-harness-zh_pro",
@@ -33757,8 +33764,8 @@
    "desc": "—"
   },
   {
-   "repo": "akslcw/dsh-negative-ledger",
-   "name": "akslcw-dsh-negative-ledger",
+   "repo": "akslcw/negative-ledger",
+   "name": "negative-ledger",
    "verdict": "ok",
    "stars": 3,
    "desc": "—"
@@ -34198,14 +34205,14 @@
    "desc": "—"
   },
   {
-   "repo": "kirkchinese/claude2dsh",
-   "name": "kirkchinese-claude2dsh",
+   "repo": "kirkchinese/harness-forge",
+   "name": "harness-forge",
    "verdict": "ok",
    "stars": 3,
    "desc": "—"
   },
   {
-   "repo": "KLRSL/dsh-packer",
+   "repo": "K-W7/dsh-packer",
    "name": "klrsl-dsh-packer",
    "verdict": "ok",
    "stars": 3,
@@ -35780,7 +35787,7 @@
    "desc": "—"
   },
   {
-   "repo": "LeslieWylie/dsh-task-relay",
+   "repo": "YaoleWu/dsh-task-relay",
    "name": "dsh-task-relay",
    "verdict": "ok",
    "stars": 2,
@@ -36228,7 +36235,7 @@
    "desc": "—"
   },
   {
-   "repo": "Saikel-Orado-Liu/dsh-cost-meter",
+   "repo": "GameGeek-Saikel/dsh-cost-meter",
    "name": "saikel-orado-liu-dsh-cost-meter",
    "verdict": "ok",
    "stars": 2,
@@ -36676,8 +36683,8 @@
    "desc": "Opt-in detached watchdog for the DSH Web process with snapshot-checked repair and explicit patch restoration."
   },
   {
-   "repo": "xiaoshihou514/dsh-vision",
-   "name": "xiaoshihou514-dsh-vision",
+   "repo": "xiaoshihou514/archived_dsh-vision",
+   "name": "archived_dsh-vision",
    "verdict": "ok",
    "stars": 2,
    "desc": "DeepSeek Harness: vision"
@@ -40372,7 +40379,7 @@
    "desc": "—"
   },
   {
-   "repo": "SajoLuo/dsh-trellis",
+   "repo": "HomoLand/dsh-trellis",
    "name": "sajoluo-dsh-trellis",
    "verdict": "ok",
    "stars": 1,
@@ -41653,7 +41660,7 @@
    "desc": "Authentication and security hardening plugin for DeepSeek Harness"
   },
   {
-   "repo": "Zero-Ke/dsh-plugin",
+   "repo": "huazetan/dsh-plugin",
    "name": "zero-ke-dsh-plugin",
    "verdict": "pending",
    "stars": 1,
@@ -42087,8 +42094,8 @@
    "desc": "—"
   },
   {
-   "repo": "22-ai-00/dsh-enhanced",
-   "name": "22-ai-00-dsh-enhanced",
+   "repo": "22-ai-00/dsh-ray",
+   "name": "dsh-ray",
    "verdict": "ok",
    "stars": 0,
    "desc": "专门用来实现dsh的增强插件集"
@@ -43270,7 +43277,7 @@
    "desc": "DSH 跑团/GM 插件：真骰子、检定判定、世界书/角色卡、DiceFrame 内容与存档互通"
   },
   {
-   "repo": "DK-Zhu/dsh-consult",
+   "repo": "DK-Zhu/mcp-consult",
    "name": "dk-zhu-dsh-consult",
    "verdict": "ok",
    "stars": 0,
@@ -44068,7 +44075,7 @@
    "desc": "—"
   },
   {
-   "repo": "Heldea-xianmiao/dsp-deepseek-peak",
+   "repo": "bingyuanshangdexianmiao/dsp-deepseek-peak",
    "name": "heldea-xianmiao-dsp-deepseek-peak",
    "verdict": "ok",
    "stars": 0,
@@ -44796,11 +44803,11 @@
    "desc": "DSH 插件：任务结束或命令卡死时用本机人声提醒，自动中断卡住的 pwsh 调用并把「怎么继续」写回工具结果，并在 spawn 之前拦掉已知的性能陷阱写法"
   },
   {
-   "repo": "knowbo/dsh-plugin",
-   "name": "knowbo-dsh-plugin",
+   "repo": "lingda-ai/dsh-plugin",
+   "name": "dsh-plugin",
    "verdict": "pending",
    "stars": 0,
-   "desc": "—"
+   "desc": "— 〔PR〕"
   },
   {
    "repo": "knowvai/dsh-plugin",
@@ -44985,7 +44992,7 @@
    "desc": "—"
   },
   {
-   "repo": "LeslieWylie/dsh-gateway-billing",
+   "repo": "YaoleWu/dsh-gateway-billing",
    "name": "lesliewylie-dsh-gateway-billing",
    "verdict": "pending",
    "stars": 0,
@@ -45118,7 +45125,7 @@
    "desc": "—"
   },
   {
-   "repo": "Liu-ty/dsh-balance-display",
+   "repo": "tynacity/dsh-balance-display",
    "name": "dsh-balance-display",
    "verdict": "ok",
    "stars": 0,
@@ -45930,8 +45937,8 @@
    "desc": "—"
   },
   {
-   "repo": "nsswkj/dsh-typewriter-blip",
-   "name": "nsswkj-dsh-typewriter-blip",
+   "repo": "NyachiQWQ/dsh-typewriter-blip",
+   "name": "dsh-typewriter-blip",
    "verdict": "ok",
    "stars": 0,
    "desc": "Speech blips while the assistant's answer streams - audible even when the window is in the background; swappab"
@@ -46007,14 +46014,14 @@
    "desc": "—"
   },
   {
-   "repo": "lilCnid/deepseek-rlm",
+   "repo": "cnidrs/deepseek-rlm",
    "name": "opencnid-deepseek-rlm",
    "verdict": "ok",
    "stars": 0,
    "desc": "—"
   },
   {
-   "repo": "lilCnid/recursus",
+   "repo": "cnidrs/recursus",
    "name": "opencnid-recursus",
    "verdict": "ok",
    "stars": 0,
@@ -46679,7 +46686,7 @@
    "desc": "In-process death black box for DeepSeek Harness (dsh) hosts: heartbeat windows, crash stacks, end-kind self-ch"
   },
   {
-   "repo": "ShenpingDD/wooden-fish-dsh",
+   "repo": "ShenpingDD/dsh-wooden-fish",
    "name": "shenpingdd-wooden-fish-dsh",
    "verdict": "ok",
    "stars": 0,
@@ -55240,8 +55247,8 @@
    "desc": "—"
   },
   {
-   "repo": "xuedai-mayi/dsh-wenshan",
-   "name": "xuedai-mayi-dsh-wenshan",
+   "repo": "xuedai-mayi/wenshan",
+   "name": "wenshan",
    "verdict": "incompatible",
    "stars": 98,
    "desc": "问山：DeepSeek Harness 地理野外实习知识图谱插件与非官方二次开发项目"
@@ -55275,7 +55282,7 @@
    "desc": "—"
   },
   {
-   "repo": "Lyn-77/ProMentor",
+   "repo": "0xLyn77/ProMentor",
    "name": "lyn-77-promentor",
    "verdict": "incompatible",
    "stars": 78,
@@ -55401,7 +55408,7 @@
    "desc": "—"
   },
   {
-   "repo": "FTShare-Lab/dsh_kline",
+   "repo": "FtShare-Lab/SuperKLine",
    "name": "ftshare-lab-dsh-kline",
    "verdict": "incompatible",
    "stars": 31,
@@ -55653,7 +55660,7 @@
    "desc": "—〔📦〕"
   },
   {
-   "repo": "Yunado/dsh-qwen38-local-qol",
+   "repo": "Yunado/dsh-local-qol",
    "name": "yunado-dsh-qwen38-local-qol",
    "verdict": "incompatible",
    "stars": 13,
@@ -57445,7 +57452,7 @@
    "desc": "—"
   },
   {
-   "repo": "Saikel-Orado-Liu/dsh-coding-preset",
+   "repo": "GameGeek-Saikel/dsh-coding-preset",
    "name": "saikel-orado-liu-dsh-coding-preset",
    "verdict": "incompatible",
    "stars": 2,
@@ -57970,8 +57977,8 @@
    "desc": "Maestro Dashboard — unified Control Center (Overview/Plugins/Usage) DSH-native"
   },
   {
-   "repo": "ddtcorex/dsh-maestro-core",
-   "name": "dsh-maestro-core",
+   "repo": "ddtcorex/dsh-maestro-supervisor",
+   "name": "ddtcorex-dsh-maestro-supervisor",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "Supervisor daemon for DSH Web resilience — auto-detect crashes, rollback to LKG, report"
@@ -58005,11 +58012,11 @@
    "desc": "—"
   },
   {
-   "repo": "eh-tools/dsh-plugin",
-   "name": "eh-tools-dsh-plugin",
+   "repo": "eh-open/dsh-plugin",
+   "name": "dsh-plugin",
    "verdict": "incompatible",
    "stars": 1,
-   "desc": "—"
+   "desc": "— 〔PR〕"
   },
   {
    "repo": "Elinpf/dsh-ops-plugins",
@@ -58054,7 +58061,7 @@
    "desc": "—"
   },
   {
-   "repo": "f0909172434/dsh-plugin-verified-search",
+   "repo": "Chih-Kai-Wang/dsh-plugin-verified-search",
    "name": "dsh-plugin-verified-search",
    "verdict": "incompatible",
    "stars": 1,
@@ -60532,7 +60539,7 @@
    "desc": "—"
   },
   {
-   "repo": "LambdaJoker/DeepSeek-Harness-Core",
+   "repo": "RandomGlow/DeepSeek-Harness-Core",
    "name": "lambdajoker-deepseek-harness-core",
    "verdict": "incompatible",
    "stars": 0,
@@ -60966,7 +60973,7 @@
    "desc": "Sprite Sheet Generator with AI Image Generation for DeepSeek Harness"
   },
   {
-   "repo": "re-ITRT/dsh-keyring",
+   "repo": "MaoZhiqin/dsh-keyring",
    "name": "re-itrt-dsh-keyring",
    "verdict": "incompatible",
    "stars": 0,
@@ -61211,7 +61218,7 @@
    "desc": "HashiCorp Vault backend for the DeepSeek Harness credential seam: central secrets, AppRole machine auth, rotat"
   },
   {
-   "repo": "Tangweiwei227/dsh-asc",
+   "repo": "Tangwei227/dsh-asc",
    "name": "tangweiwei227-dsh-asc",
    "verdict": "incompatible",
    "stars": 0,
@@ -61981,8 +61988,8 @@
    "desc": "让 dsh 用独立的 OpenAI 兼容视觉模型读图：纯文本路由下粘贴图片自动改写为附件标记，聊天流内联显示图片（右对齐缩略图/点击放大/复制/拖拽），主对话历史只保留纯文本描述"
   },
   {
-   "repo": "ywleeo/dsh-balance",
-   "name": "ywleeo-dsh-balance",
+   "repo": "DSH43/dsh-balance",
+   "name": "dsh-balance",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "在 dsh Web 对话底部（token 统计前）显示 DeepSeek 账户余额的精简插件"
@@ -62541,8 +62548,8 @@
    "desc": "Playwright-powered browser automation for DeepSeek Harness"
   },
   {
-   "repo": "bruc3van/safer-dsh-market",
-   "name": "safer-dsh-market",
+   "repo": "bruc3van/dsh-market-pro",
+   "name": "dsh-market-pro",
    "verdict": "ok",
    "stars": 7,
    "desc": "唯一主打安全，提倡先审查再安装的DeepSeek Harness市场"
@@ -63423,8 +63430,8 @@
    "desc": "DSH Web 插件：通过锁定应用内浏览交互，使远程浏览器（nginx/反向代理）也能使用工作区目录选择器"
   },
   {
-   "repo": "gzh330205/deepseek-harness-desktop",
-   "name": "gzh330205-deepseek-harness-desktop",
+   "repo": "gzhBigger/deepseek-harness-desktop",
+   "name": "deepseek-harness-desktop",
    "verdict": "ok",
    "stars": 2,
    "desc": "—"
@@ -63626,15 +63633,15 @@
    "desc": "—"
   },
   {
-   "repo": "peach0x33a/dsh-open-browser",
+   "repo": "0x33a/dsh-open-browser",
    "name": "dsh-open-browser",
    "verdict": "ok",
    "stars": 2,
    "desc": "—"
   },
   {
-   "repo": "qinlinglong/deepseek-harness-desktop",
-   "name": "qinlinglong-deepseek-harness-desktop",
+   "repo": "qinlinglong/dsh-desktop",
+   "name": "dsh-desktop",
    "verdict": "ok",
    "stars": 2,
    "desc": "deepseek harness 桌面版"
@@ -63668,8 +63675,8 @@
    "desc": "DeepSeek Harness (dsh) plugin: control the dsh service lifetime (always-on / tray / follow-window) for the dsh"
   },
   {
-   "repo": "sender-dev/dsh-desktop",
-   "name": "sender-dev-dsh-desktop",
+   "repo": "Menelthor/dsh-desktop",
+   "name": "dsh-desktop",
    "verdict": "ok",
    "stars": 2,
    "desc": "A local-first, cross-platform desktop shell for DeepSeek Harness."
@@ -64109,8 +64116,8 @@
    "desc": "Deepseek Harness Desktop ，Designed for beginners ,Ready to use right out of the box"
   },
   {
-   "repo": "chen7712369/dsh-web-launcher",
-   "name": "chen7712369-dsh-web-launcher",
+   "repo": "no-Lord/dsh-web-launcher",
+   "name": "dsh-web-launcher",
    "verdict": "pending",
    "stars": 1,
    "desc": "基于浏览器的Deepseek Harness快速启动器"
@@ -65068,8 +65075,8 @@
    "desc": "—"
   },
   {
-   "repo": "weichi-ai/dshd",
-   "name": "weichi-ai-dshd",
+   "repo": "chuchenai/dshd",
+   "name": "dshd",
    "verdict": "pending",
    "stars": 1,
    "desc": "dshd is deepseek harness desktop"
@@ -66706,8 +66713,8 @@
    "desc": "DSH plugin for controlling browsers (CDP/Playwright) — DeepSeek Harness 操控浏览器插件"
   },
   {
-   "repo": "peach-zhang/deepseek-harness-desktop",
-   "name": "peach-zhang-deepseek-harness-desktop",
+   "repo": "tao200967/deepseek-harness-desktop",
+   "name": "deepseek-harness-desktop",
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH Desktop 是基于 Tauri 2 的非官方 DeepSeek Harness 桌面客户端，内置 Node.js 和完整运行环境，支持 Windows 与 macOS，无需配置环境或使用命令行，下载安装即可运"
@@ -67294,8 +67301,8 @@
    "desc": "—"
   },
   {
-   "repo": "yousj666/deepseek-harness-desktop",
-   "name": "yousj666-deepseek-harness-desktop",
+   "repo": "Yousj-cc/deepseek-harness-desktop",
+   "name": "deepseek-harness-desktop",
    "verdict": "pending",
    "stars": 0,
    "desc": "—"
@@ -67343,8 +67350,8 @@
    "desc": "—"
   },
   {
-   "repo": "zepeng-jin/dsh-particle-whale",
-   "name": "zepeng-jin-dsh-particle-whale",
+   "repo": "can-mrjin/dsh-particle-whale",
+   "name": "dsh-particle-whale",
    "verdict": "ok",
    "stars": 0,
    "desc": "🐳 DeepSeek official 3D particle whale plugin for DeepSeek Harness / DSH Desktop (Three.js WebGL)"
@@ -67588,15 +67595,15 @@
    "desc": "将 WorkBuddy 桌面 App 包含的模型自动接入 DeepSeek Harness，零配置使用"
   },
   {
-   "repo": "Fisfzy/dsh-ego-browser",
+   "repo": "omdsh-dev/dsh-ego-browser",
    "name": "dsh-ego-browser",
    "verdict": "incompatible",
    "stars": 203,
    "desc": "DSH（DeepSeek Harness）插件：把 ego-lite 浏览器（给 AI Agent 用的 Chromium）接入 HARNESS——13 个结构化 ego_* 工具（文本语义快照、语义定位点击、表单填充、"
   },
   {
-   "repo": "ChisaAlter/WhaleIsle",
-   "name": "WhaleIsle",
+   "repo": "ChisaAlter/Wisle",
+   "name": "Wisle",
    "verdict": "incompatible",
    "stars": 172,
    "desc": "DSH桌面端，支持主题和背景图等多种个性化配置"
@@ -69436,8 +69443,8 @@
    "desc": "—"
   },
   {
-   "repo": "louke6572/dsh-whale-widget-plus",
-   "name": "louke6572-dsh-whale-widget-plus",
+   "repo": "louke6572/dsh-Dfy",
+   "name": "dsh-Dfy",
    "verdict": "ok",
    "stars": 17,
    "desc": "基于DeepSeek-Balance-Whale-Widget开发，新增了不同版本的表情，需要那个版本的表情可以自己让agent帮你换，增加了火山coding plan额度查询，新增加台词自定义切换增加，增加了表情与台词"
@@ -69786,7 +69793,7 @@
    "desc": "—"
   },
   {
-   "repo": "f0909172434/dsh-deepseek-girl-pet",
+   "repo": "Chih-Kai-Wang/dsh-deepseek-girl-pet",
    "name": "dsh-deepseek-girl-pet",
    "verdict": "ok",
    "stars": 3,
@@ -70836,7 +70843,7 @@
    "desc": "狼兔一一任务宠物：DSH Web 桌面宠物插件，狼/兔/一一三角色切换 + 全套16表情随任务变化 + 去水印一一头像（资源持久化打包，同源路由，离线可用）"
   },
   {
-   "repo": "StarCried/starlite-dsh",
+   "repo": "StarCried/starlite-desktop",
    "name": "starcried-dsh-inochi2d-pet",
    "verdict": "ok",
    "stars": 0,
@@ -71984,7 +71991,7 @@
    "desc": "Bilingual tutorials for DeepSeek Harness: getting started, architecture, plugin development, pre-publish self-"
   },
   {
-   "repo": "B-TQ/dsh-wallpaper",
+   "repo": "The-Bluebu/dsh-wallpaper",
    "name": "b-tq-dsh-wallpaper",
    "verdict": "ok",
    "stars": 1,
@@ -72614,8 +72621,8 @@
    "desc": "MCP server manager plugin for DeepSeek Harness: Settings → MCP page, OAuth (PKCE + dynamic client registration"
   },
   {
-   "repo": "sliverp/dsh-hub-plugin",
-   "name": "sliverp-dsh-hub-plugin",
+   "repo": "dsh-hub-managers/dsh-hub-plugin",
+   "name": "dsh-hub-plugin",
    "verdict": "ok",
    "stars": 16,
    "desc": "Native DSH Hub marketplace plugin for DeepSeek Harness"
@@ -72639,13 +72646,6 @@
    "name": "jr-jr07-dsh-modlens-installer",
    "verdict": "pending",
    "stars": 9,
-   "desc": "—"
-  },
-  {
-   "repo": "nonentity303/dsh-plugin-manager",
-   "name": "nonentity303-dsh-plugin-manager",
-   "verdict": "ok",
-   "stars": 8,
    "desc": "—"
   },
   {
@@ -72887,8 +72887,8 @@
    "desc": "—"
   },
   {
-   "repo": "zhang66633/.dsh-plugin-installer",
-   "name": ".dsh-plugin-installer",
+   "repo": "zhang66633/dsh-plugin-installer",
+   "name": "zhang66633-dsh-plugin-installer",
    "verdict": "pending",
    "stars": 2,
    "desc": "DeepSeek Harness（dsh）的插件商店 + 安装助手：在 Web GUI 里逛插件目录，一键确认安装，agent 替你装好"
@@ -73496,8 +73496,8 @@
    "desc": "—"
   },
   {
-   "repo": "lsby/dsh-plugin-manager",
-   "name": "lsby-dsh-plugin-manager",
+   "repo": "lsby-lab/dsh-plugin-manager",
+   "name": "dsh-plugin-manager",
    "verdict": "ok",
    "stars": 0,
    "desc": "—"
@@ -74224,7 +74224,7 @@
    "desc": "Bridge Claude Code memory, skills, and config into DeepSeek Harness"
   },
   {
-   "repo": "LeslieWylie/dsh-plugin-release",
+   "repo": "YaoleWu/dsh-plugin-release",
    "name": "dsh-plugin-release",
    "verdict": "pending",
    "stars": 2,
@@ -75631,7 +75631,7 @@
    "desc": "—"
   },
   {
-   "repo": "Saikel-Orado-Liu/dsh-archive-manager",
+   "repo": "GameGeek-Saikel/dsh-archive-manager",
    "name": "saikel-orado-liu-dsh-archive-manager",
    "verdict": "ok",
    "stars": 1,
@@ -76653,11 +76653,11 @@
    "desc": "Attach files/folders in the DSH composer: clipboard paste, native picker, @-mention path search, paged Markdow"
   },
   {
-   "repo": "william-jin-cmu/dsh-artifact",
-   "name": "william-jin-cmu-dsh-artifact",
+   "repo": "williamjinq/dsh-artifact",
+   "name": "dsh-artifact",
    "verdict": "ok",
    "stars": 0,
-   "desc": "dsh 插件：文件交付协议——send_artifact 工具经 tool/result meta 携带结构化描述子，任意客户端可渲染"
+   "desc": "dsh 插件：文件交付协议——send_artifact 工具经 tool/result meta 携带结构化描述子，任意客户端可渲染 〔PR〕"
   },
   {
    "repo": "wy869/deepseek-harness-desktop",
@@ -77115,7 +77115,7 @@
    "desc": "DeepSeek Harness 会话删除插件：设置页管理归档会话，真正删除磁盘日志（回收站可还原）+ 批量清理——官方归档只隐藏不删盘，这里补上"
   },
   {
-   "repo": "1475505/dsh-plugin-miliastra-toolbox",
+   "repo": "duduk233/dsh-plugin-miliastra-toolbox",
    "name": "dsh-plugin-miliastra-toolbox",
    "verdict": "incompatible",
    "stars": 14,
@@ -77689,8 +77689,8 @@
    "desc": "DeepSeek Harness usage stats by vendor (subscription / official API) × KPI: 53-week heatmap, trend chart, mode"
   },
   {
-   "repo": "komoai2026/dsh-zpdf",
-   "name": "komoai2026-dsh-zpdf",
+   "repo": "nguyenvanhoang1/dsh-zpdf",
+   "name": "dsh-zpdf",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "Official ZPDF tools for DeepSeek Harness with durable API-key and settings integration."
@@ -77759,7 +77759,7 @@
    "desc": "DSH 文档读写工具包 - PDF/DOCX/XLSX/CSV 读写与 PDF 导出（利用dsh制作的，希望能帮到你们）"
   },
   {
-   "repo": "re-ITRT/dsh-file-fix",
+   "repo": "MaoZhiqin/dsh-file-fix",
    "name": "re-itrt-dsh-file-fix",
    "verdict": "incompatible",
    "stars": 1,
@@ -77780,8 +77780,8 @@
    "desc": "DeepSeek Harness 基于 MySQL 的后端存储插件 可通过 storage-domain 配置用于 workspace、session-projection-cache 和 message-feedbac"
   },
   {
-   "repo": "tallahandsome-ux/dsh-fetch-third-party",
-   "name": "tallahandsome-ux-dsh-fetch-third-party",
+   "repo": "tallahandsome-ux/dsh-fetch-search",
+   "name": "dsh-fetch-search",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "Safe third-party web fetch for DSH — delegates page crawling to user-configured services with no direct URL ac"
@@ -79796,7 +79796,7 @@
    "desc": "DSH 数据库 MCP 桥接插件：让 AI 直接查询 MySQL / PostgreSQL / MariaDB / SQLite / SQL Server"
   },
   {
-   "repo": "Mvyvn/dsh-desktop-notify",
+   "repo": "YunAxis/dsh-desktop-notify",
    "name": "mvyvn-dsh-desktop-notify",
    "verdict": "ok",
    "stars": 1,
@@ -80356,8 +80356,8 @@
    "desc": "—"
   },
   {
-   "repo": "having5548/dsh-notify",
-   "name": "having5548-dsh-notify",
+   "repo": "CeruleanCode/dsh-notify",
+   "name": "dsh-notify",
    "verdict": "ok",
    "stars": 0,
    "desc": "Universal notification plugin for DeepSeek Harness: in-app toasts, native Windows toasts, one-click approval f"
@@ -81154,8 +81154,8 @@
    "desc": "DeepSeek Harness 长对话消息的查看/搜索/跳转工具"
   },
   {
-   "repo": "godchen520/dsh-web-remote",
-   "name": "godchen520-dsh-web-remote",
+   "repo": "ChenXY-dev/dsh-palm-plugin",
+   "name": "dsh-palm-plugin",
    "verdict": "incompatible",
    "stars": 11,
    "desc": "DSH 手机/外网远程访问插件：免配置公网隧道 + 局域网 HTTPS 直连 + 自定义公网链接/端口 + 微信机器人"
@@ -82043,7 +82043,7 @@
    "desc": "—"
   },
   {
-   "repo": "Cinnamobot/dsh-disclosure-tweaks",
+   "repo": "shafuneko/dsh-disclosure-tweaks",
    "name": "cinnamobot-dsh-disclosure-tweaks",
    "verdict": "incompatible",
    "stars": 0,
@@ -82561,8 +82561,8 @@
    "desc": "AnySearch web search provider and advanced search tools for DeepSeek Harness (DSH)"
   },
   {
-   "repo": "bruc3van/awesome-dsh-plugin",
-   "name": "bruc3van-awesome-dsh-plugin",
+   "repo": "bruc3van/awesome-dsh-plugin-pro",
+   "name": "awesome-dsh-plugin-pro",
    "verdict": "pending",
    "stars": 383,
    "desc": "30 秒找到真正适合你的 DeepSeek Harness插件"
@@ -84493,8 +84493,8 @@
    "desc": "Discover The Best DSH plugins"
   },
   {
-   "repo": "cxdyun/dsh-skills-marketplace",
-   "name": "cxdyun-dsh-skills-marketplace",
+   "repo": "cxdywhb/dsh-skills-marketplace",
+   "name": "dsh-skills-marketplace",
    "verdict": "ok",
    "stars": 3,
    "desc": "DeepSeek Harness 版本的类 CodeX 插件市场"
@@ -84689,7 +84689,7 @@
    "desc": "A DSH Web plugin that keeps long answers and detailed prompts side by side with a dockable Composer."
   },
   {
-   "repo": "LeslieWylie/review-workflow",
+   "repo": "YaoleWu/review-workflow",
    "name": "lesliewylie-review-workflow",
    "verdict": "ok",
    "stars": 3,
@@ -85508,7 +85508,7 @@
    "desc": "A DSH plugin that gives AI characters persistent relationships and evolving user models through long-term inte"
   },
   {
-   "repo": "LeslieWylie/dsh-memory-evidence",
+   "repo": "YaoleWu/dsh-memory-evidence",
    "name": "dsh-memory-evidence",
    "verdict": "pending",
    "stars": 2,
@@ -87153,14 +87153,14 @@
    "desc": "Configurable and secure multi-provider web search for DeepSeek Harness"
   },
   {
-   "repo": "LeslieWylie/dsh-fleet-audit",
+   "repo": "YaoleWu/dsh-fleet-audit",
    "name": "dsh-fleet-audit",
    "verdict": "ok",
    "stars": 1,
    "desc": "DSH agent-fleet hygiene audit plugin: credential-file permissions, embedded git-"
   },
   {
-   "repo": "LeslieWylie/dsh-md-preview",
+   "repo": "YaoleWu/dsh-md-preview",
    "name": "lesliewylie-dsh-md-preview",
    "verdict": "ok",
    "stars": 1,
@@ -87328,8 +87328,8 @@
    "desc": "Git workflow plugin for DeepSeek Harness: slash commands and read-only git tools"
   },
   {
-   "repo": "masquerator-coder/dsh-memory",
-   "name": "masquerator-coder-dsh-memory",
+   "repo": "fuqiang-lab/dsh-memory",
+   "name": "dsh-memory",
    "verdict": "ok",
    "stars": 1,
    "desc": "Deepseek Harness memory plugin"
@@ -89540,8 +89540,8 @@
    "desc": "KnowzCode TDD / quality-gate workflow for DeepSeek Harness"
   },
   {
-   "repo": "kp-z/dsh-dev-git-graph",
-   "name": "kp-z-dsh-dev-git-graph",
+   "repo": "kp-z/dsh-plugins",
+   "name": "dsh-plugins",
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH Web Git Graph panel — a faithful port of vscode-git-graph 1.30.0, auto-bound to the session workspace, wit"
@@ -90464,7 +90464,7 @@
    "desc": "Presentation-complete Agent Client Protocol server for deepseek-harness: streaming text, reasoning, tool cards"
   },
   {
-   "repo": "sobermh/tokens_DshWebSearch_code",
+   "repo": "TokensAPI/tokens_DshWebSearch_code",
    "name": "sobermh-tokens-dshwebsearch-code",
    "verdict": "ok",
    "stars": 0,
@@ -91626,8 +91626,8 @@
    "desc": "手机平板远程 DeepSeek Harness：扫码即可继续使用电脑上的 DSH，无需远程桌面 / SSH / 公网 IP，支持一次性配对、Github授权加密登录，独立设备授权与随时撤销，实现远程连接很简单，但安全才是"
   },
   {
-   "repo": "drewnekota/cetus",
-   "name": "drewnekota-cetus",
+   "repo": "williamjinq/cetus",
+   "name": "cetus",
    "verdict": "incompatible",
    "stars": 146,
    "desc": "One macOS app for Claude Code, Codex, and every agent runtime you use — scheduled runs, global hotkey launcher"
@@ -92543,8 +92543,8 @@
    "desc": "更改 deepseek harness 思考过程语言"
   },
   {
-   "repo": "william-jin-cmu/dsh-companion",
-   "name": "william-jin-cmu-dsh-companion",
+   "repo": "williamjinq/dsh-companion",
+   "name": "dsh-companion",
    "verdict": "incompatible",
    "stars": 4,
    "desc": "Archived dsh edition — moved to https://github.com/drewnekota/cetus"
@@ -92641,7 +92641,7 @@
    "desc": "DSH Web 安全自定义指令管理器：编辑全局 AGENTS.md，支持模板、Markdown 预览、历史恢复、导入导出与并发保护"
   },
   {
-   "repo": "kam74515-boop/dsh-everything-oauth",
+   "repo": "HeyKarlD/dsh-everything-oauth",
    "name": "dsh-everything-oauth",
    "verdict": "incompatible",
    "stars": 3,
@@ -93502,8 +93502,8 @@
    "desc": "Codex-style Git workbench for DSH: workspace-scoped changes, diff, stage, commit, guarded branch operations, g"
   },
   {
-   "repo": "ddtcorex/dsh-maestro-memory",
-   "name": "ddtcorex-dsh-maestro-memory",
+   "repo": "ddtcorex/maestro-memory",
+   "name": "maestro-memory",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "DSH plugin for durable cross-session memory and todos: five tracks (global, user, project, key, daily), confir"
@@ -93719,8 +93719,8 @@
    "desc": "Manage Git worktrees inside DSH: scan workspace repositories, create worktrees, add them as DSH workspaces, op"
   },
   {
-   "repo": "masquerator-coder/dsh-im-gateway",
-   "name": "masquerator-coder-dsh-im-gateway",
+   "repo": "fuqiang-lab/dsh-im-gateway",
+   "name": "dsh-im-gateway",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "Deepseek harness im gateway"
@@ -95434,7 +95434,7 @@
    "desc": "Per-host personalization for DSH: custom instructions, local long-term memory, and reply-tone presets."
   },
   {
-   "repo": "LeslieWylie/dsh-ops-kit",
+   "repo": "YaoleWu/dsh-ops-kit",
    "name": "dsh-ops-kit",
    "verdict": "pending",
    "stars": 2,
@@ -95518,7 +95518,7 @@
    "desc": "DeepSeek Harness vision plugin: visual working memory for text-only agents (numb 〔PR〕"
   },
   {
-   "repo": "LeslieWylie/dsh-ops-kit-legacy",
+   "repo": "YaoleWu/dsh-ops-kit-legacy",
    "name": "dsh-ops-kit-legacy",
    "verdict": "ok",
    "stars": 1,
