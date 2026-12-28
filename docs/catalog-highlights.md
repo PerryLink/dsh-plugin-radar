@@ -8,8 +8,8 @@
 
 <!-- AUTO:featured:START -->
 
-> 人工策展 53 款插件，按 11 类分组、类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/awesome-50.json）。数据截至 2026-12-29 01:32（UTC+8）。
-> *Human-curated 53 plugins in 11 groups, star-sorted within each; stars auto-refresh every 6 hours (membership via PR to data/awesome-50.json). As of 2026-12-29 01:32 (UTC+8).*
+> 人工策展 53 款插件，按 11 类分组、类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/awesome-50.json）。数据截至 2026-12-29 01:34（UTC+8）。
+> *Human-curated 53 plugins in 11 groups, star-sorted within each; stars auto-refresh every 6 hours (membership via PR to data/awesome-50.json). As of 2026-12-29 01:34 (UTC+8).*
 
 ### 🚀 智力增强 Booster（7）
 *Intelligence Boosters (7)*
@@ -51,7 +51,7 @@
 ### 🤖 Agent 能力与编排（7）
 *Agent Orchestration (7)*
 
-- [可用记录] **[rea](https://github.com/morluto/rea)** · 513798★ — 用 agent 逆向工程任何东西：从应用行为到原生二进制
+- [可用记录] **[rea](https://github.com/morluto/rea)** · 513801★ — 用 agent 逆向工程任何东西：从应用行为到原生二进制
 - [待定] **[distilly](https://github.com/titanwings/distilly)** · 27513★ — 把专家思维蒸馏为可复用 Skills 的平台（24k★，Agent 域之最，原名 colleague-skill；雷达判可用）
 - [待定] **[dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams)** · 3502★ — 多代理团队编排
 - [可用记录] **[helloagents](https://github.com/hellowind777/helloagents)** · 706★ — agent 能力合集
@@ -116,8 +116,8 @@
 
 <!-- AUTO:bundles:START -->
 
-> 人工策展 15 个整合包：内测成员作品置顶，其下按预设套件 / 能力合集 / 发行版 / 配方管理器四形态分组，类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/bundles.json）。数据截至 2026-12-29 01:32（UTC+8）。
-> *Human-curated 15 bundles: insider picks pinned on top, then presets / collections / distributions / recipe managers, star-sorted; auto-refreshed every 6 hours. As of 2026-12-29 01:32 (UTC+8).*
+> 人工策展 15 个整合包：内测成员作品置顶，其下按预设套件 / 能力合集 / 发行版 / 配方管理器四形态分组，类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/bundles.json）。数据截至 2026-12-29 01:34（UTC+8）。
+> *Human-curated 15 bundles: insider picks pinned on top, then presets / collections / distributions / recipe managers, star-sorted; auto-refreshed every 6 hours. As of 2026-12-29 01:34 (UTC+8).*
 
 ### ⭐ 内测成员作品（1）
 *Insider Members (1)*
