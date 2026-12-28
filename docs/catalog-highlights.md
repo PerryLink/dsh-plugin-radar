@@ -8,14 +8,14 @@
 
 <!-- AUTO:featured:START -->
 
-> 人工策展 53 款插件，按 11 类分组、类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/awesome-50.json）。数据截至 2026-12-29 01:34（UTC+8）。
-> *Human-curated 53 plugins in 11 groups, star-sorted within each; stars auto-refresh every 6 hours (membership via PR to data/awesome-50.json). As of 2026-12-29 01:34 (UTC+8).*
+> 人工策展 53 款插件，按 11 类分组、类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/awesome-50.json）。数据截至 2026-12-29 06:48（UTC+8）。
+> *Human-curated 53 plugins in 11 groups, star-sorted within each; stars auto-refresh every 6 hours (membership via PR to data/awesome-50.json). As of 2026-12-29 06:48 (UTC+8).*
 
 ### 🚀 智力增强 Booster（7）
 *Intelligence Boosters (7)*
 
-- [不兼容记录] **[dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)** · 6694★ — 注入器 × 思维模式路由套装：免重启运行时注入器 + 任务感知推理模式路由预设（P1-P23 实测）
-- [不兼容记录] **[ouroboros](https://github.com/Q00/ouroboros)** · 6465★ — Agent OS：agent 自我变强、人只守底线——自进化运行时（5.7k★；rc.8 实测 ✅）
+- [不兼容记录] **[dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)** · 6693★ — 注入器 × 思维模式路由套装：免重启运行时注入器 + 任务感知推理模式路由预设（P1-P23 实测）
+- [不兼容记录] **[ouroboros](https://github.com/Q00/ouroboros)** · 6466★ — Agent OS：agent 自我变强、人只守底线——自进化运行时（5.7k★；rc.8 实测 ✅）
 - [不兼容记录] **[harmony-next.skills](https://github.com/linhay/harmony-next.skills)** · 384★ — 技能驱动的工作流增强
 - [待定] **[superpowers-dsh](https://github.com/LayneChai/superpowers-dsh)** · 181★ — TDD/调试/计划等开发技能集
 - [待定] **[forkprobe](https://github.com/Jayden-X-L/forkprobe)** · 76★ — 同一任务跑多个技能对比，自动选优
@@ -25,7 +25,7 @@
 ### 🖥 界面与工作台（6）
 *UI & Workbench (6)*
 
-- [未索引] **[dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui)** · 10916★ — Web UI 增强与皮肤合集：任务看板、Git 图、移动端、皮肤中心
+- [未索引] **[dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui)** · 10919★ — Web UI 增强与皮肤合集：任务看板、Git 图、移动端、皮肤中心
 - [待定] **[DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar)** · 5591★ — 侧边栏变完整工作台：文件编辑/终端/Git/子代理，支持三方注册扩展页
 - [可用记录] **[dsh-genui](https://github.com/omdsh-dev/dsh-genui)** · 1199★ — GenUI 内联组件：图表/表单/测验/3D 场景 + action 事件环
 - [不兼容记录] **[dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize)** · 362★ — 对话中生成交互式可视化卡片
@@ -35,15 +35,15 @@
 ### ⌨️ 终端与桌面端（4）
 *Terminal & Desktop (4)*
 
-- [待定] **[dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** · 38321★ — 生态最高星桌面客户端（21.5k★，原 deepseek-harness-desktop 再改名）：万物皆插件、桌面本身也是插件（雷达重测中；rc.8 源码路径实测 ✅）
-- [可用记录] **[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** · 9860★ — 官方尚无终端 TUI 的补位之作：Claude Code 风格全屏交互终端——像素鲸鱼顶栏、实时状态行、思考流式展开；Cordis 插件形态（dsh plugin add dsh-tui 即装），三仓协作生态与 npm 分发；★3907 TUI 品类头牌（维护者手测通过背书）
+- [待定] **[dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** · 38323★ — 生态最高星桌面客户端（21.5k★，原 deepseek-harness-desktop 再改名）：万物皆插件、桌面本身也是插件（雷达重测中；rc.8 源码路径实测 ✅）
+- [可用记录] **[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** · 9863★ — 官方尚无终端 TUI 的补位之作：Claude Code 风格全屏交互终端——像素鲸鱼顶栏、实时状态行、思考流式展开；Cordis 插件形态（dsh plugin add dsh-tui 即装），三仓协作生态与 npm 分发；★3907 TUI 品类头牌（维护者手测通过背书）
 - [未索引] **[deepseek-harness-desktop](https://github.com/hairyf/deepseek-harness-desktop)** · 3752★ — Tauri 桌面版：5MB 安装包零环境配置，Win/macOS/Linux
 - [待定] **[dsh-tianshu-tui](https://github.com/huiliyi37/dsh-tianshu-tui)** · 322★ — 自研 ANSI 渲染的极简终端 UI
 
 ### 👁 视觉与多模态（4）
 *Vision & Multimodal (4)*
 
-- [可用记录] **[modlens](https://github.com/liustack/modlens)** · 5232★ — 生态第一个视觉插件，视觉工作流的基准方案
+- [可用记录] **[modlens](https://github.com/liustack/modlens)** · 5233★ — 生态第一个视觉插件，视觉工作流的基准方案
 - [待定] **[dsh-vision-router](https://github.com/ysr666/dsh-vision-router)** · 1339★ — 内置免费视觉模型路由，给文本 agent 装眼睛
 - [不兼容记录] **[agent-vision-toolkit](https://github.com/Anionex/agent-vision-toolkit)** · 1270★ — 通用 agent 视觉工具箱：多图理解/图片问答/前端 UI 还原/GUI 自动化（dsh-vision-toolkit 同作者）
 - [待定] **[dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit)** · 962★ — 带意图图片问答、长截图 OCR、UI 还原
@@ -51,9 +51,9 @@
 ### 🤖 Agent 能力与编排（7）
 *Agent Orchestration (7)*
 
-- [可用记录] **[rea](https://github.com/morluto/rea)** · 513801★ — 用 agent 逆向工程任何东西：从应用行为到原生二进制
-- [待定] **[distilly](https://github.com/titanwings/distilly)** · 27513★ — 把专家思维蒸馏为可复用 Skills 的平台（24k★，Agent 域之最，原名 colleague-skill；雷达判可用）
-- [待定] **[dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams)** · 3502★ — 多代理团队编排
+- [可用记录] **[rea](https://github.com/morluto/rea)** · 514028★ — 用 agent 逆向工程任何东西：从应用行为到原生二进制
+- [待定] **[distilly](https://github.com/titanwings/distilly)** · 27515★ — 把专家思维蒸馏为可复用 Skills 的平台（24k★，Agent 域之最，原名 colleague-skill；雷达判可用）
+- [待定] **[dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams)** · 3503★ — 多代理团队编排
 - [可用记录] **[helloagents](https://github.com/hellowind777/helloagents)** · 706★ — agent 能力合集
 - [待定] **[sandbase-harness](https://github.com/sandbaseai/sandbase-harness)** · 644★ — CMA 兼容开源 agent 运行时，任意模型可驱动
 - [不兼容记录] **[open-record-replay](https://github.com/humblebanana/open-record-replay)** · 111★ — macOS 录制回放：把鼠标/键盘/UI 事件存为结构化轨迹供 agent 学习重放
@@ -71,7 +71,7 @@
 ### 🧠 记忆与上下文（3）
 *Memory & Context (3)*
 
-- [不兼容记录] **[EverOS](https://github.com/EverMind-AI/EverOS)** · 14221★ — 全 agent 便携记忆层：本地优先、Markdown-native（12.4k★ 记忆域之最；rc.8 实测 ✅）
+- [不兼容记录] **[EverOS](https://github.com/EverMind-AI/EverOS)** · 14223★ — 全 agent 便携记忆层：本地优先、Markdown-native（12.4k★ 记忆域之最；rc.8 实测 ✅）
 - [待定] **[dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve)** · 1050★ — 五轨记忆 + git 分支托管 + 后台自我进化
 - [不兼容记录] **[mnemon](https://github.com/mnemon-dev/mnemon)** · 809★ — 跨 agent、本地优先的持久记忆
 
@@ -86,14 +86,14 @@
 ### 🗂 文件、数据与浏览（3）
 *Files, Data & Browsing (3)*
 
-- [未索引] **[dsh-browser](https://github.com/Lum1104/dsh-browser)** · 1277★ — Chrome 侧栏扩展，让 DSH 直接操作浏览器
+- [未索引] **[dsh-browser](https://github.com/Lum1104/dsh-browser)** · 1278★ — Chrome 侧栏扩展，让 DSH 直接操作浏览器
 - [待定] **[dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro)** · 98★ — 增强型持久网页搜索
 - [待定] **[dsh-plugin-mineru](https://github.com/HuanLinOTO/dsh-plugin-mineru)** · 53★ — PDF/图片/Office 转结构化 Markdown
 
 ### 🛒 市场与管理（4）
 *Marketplaces & Management (4)*
 
-- [可用记录] **[dsh-market](https://github.com/dsh-market/dsh-market)** · 15663★ — 持续收录 1000+ 插件的市场：中文搜索 + 五维评分
+- [可用记录] **[dsh-market](https://github.com/dsh-market/dsh-market)** · 15668★ — 持续收录 1000+ 插件的市场：中文搜索 + 五维评分
 - [可用记录] **[dsh-web-plugin-manager](https://github.com/LX2000WASD/dsh-web-plugin-manager)** · 64★ — Web UI 一键管理插件：启停/装卸/环境管理
 - [待定] **[dsh-plugin-check](https://github.com/omdsh-dev/dsh-plugin-check)** · 25★ — 插件健康检查：清单协议/patch 格式/构建陷阱
 - [不兼容记录] **[deepseek-plugin-store](https://github.com/Ericwong5021/deepseek-plugin-store)** · 22★ — 独立社区插件商店：发现/安装/提交经验证的插件
@@ -116,8 +116,8 @@
 
 <!-- AUTO:bundles:START -->
 
-> 人工策展 15 个整合包：内测成员作品置顶，其下按预设套件 / 能力合集 / 发行版 / 配方管理器四形态分组，类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/bundles.json）。数据截至 2026-12-29 01:34（UTC+8）。
-> *Human-curated 15 bundles: insider picks pinned on top, then presets / collections / distributions / recipe managers, star-sorted; auto-refreshed every 6 hours. As of 2026-12-29 01:34 (UTC+8).*
+> 人工策展 15 个整合包：内测成员作品置顶，其下按预设套件 / 能力合集 / 发行版 / 配方管理器四形态分组，类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/bundles.json）。数据截至 2026-12-29 06:48（UTC+8）。
+> *Human-curated 15 bundles: insider picks pinned on top, then presets / collections / distributions / recipe managers, star-sorted; auto-refreshed every 6 hours. As of 2026-12-29 06:48 (UTC+8).*
 
 ### ⭐ 内测成员作品（1）
 *Insider Members (1)*
@@ -127,15 +127,15 @@
 ### 🎚 预设与配置套件（4）
 *Presets & Config Kits (4)*
 
-- [不兼容记录] **[dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)** · 6694★ — 注入器 × 思维模式路由套装：免重启运行时注入器 + P1-P23 任务感知推理模式路由（rc.8 实测 ✅）
-- [待定] **[dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard)** · 3678★ — 两阶段预设：极简模式对齐启动 → 全量装载（rc.8 实测 ✅）
+- [不兼容记录] **[dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)** · 6693★ — 注入器 × 思维模式路由套装：免重启运行时注入器 + P1-P23 任务感知推理模式路由（rc.8 实测 ✅）
+- [待定] **[dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard)** · 3677★ — 两阶段预设：极简模式对齐启动 → 全量装载（rc.8 实测 ✅）
 - [不兼容记录] **[dsh-gitbash-preset](https://github.com/liceses/dsh-gitbash-preset)** · 129★ — Windows 一键「极简模式 Git Bash」预设：把自带极简模式的 bash 调用映射到 Git Bash
 - [待定] **[dsh-roleplay-preset](https://github.com/oliblue-evan/dsh-roleplay-preset)** · 38★ — 沉浸式角色扮演预设：零工具纯对话、酒馆式演出格式、文件记忆库
 
 ### 🧩 能力合集（8）
 *Capability Collections (8)*
 
-- [可用记录] **[Aegis](https://github.com/GanyuanRan/Aegis)** · 1479★ — 软件工程方法论技能包：baseline-first 规划、系统性重构（rc.8 实测 ✅）
+- [可用记录] **[Aegis](https://github.com/GanyuanRan/Aegis)** · 1480★ — 软件工程方法论技能包：baseline-first 规划、系统性重构（rc.8 实测 ✅）
 - [可用记录] **[helloagents](https://github.com/hellowind777/helloagents)** · 706★ — agent 能力合集（rc.8 实测 ✅）
 - [可用记录] **[dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill)** · 670★ — 完整逆向工程技能合集（85 个 SKILL.md）
 - [可用记录] **[DeepSec](https://github.com/Unclecheng-li/DeepSec)** · 529★ — AI 安全攻防一体化合集：Android · Web · Native · 协议 · 恶意代码 · AI 六域
