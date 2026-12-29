@@ -3,6 +3,18 @@
 # DSH Plugin Radar
 
 <p align="center">
+  <strong>简体中文</strong> ·
+  <a href="README-zh-TW.md">繁體中文</a> ·
+  <a href="README-en.md">English</a> ·
+  <a href="README-fr.md">Français</a> ·
+  <a href="README-ru.md">Русский</a> ·
+  <a href="README-es.md">Español</a> ·
+  <a href="README-pt.md">Português</a> ·
+  <a href="README-de.md">Deutsch</a> ·
+  <a href="README-ja.md">日本語</a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/AdamPlatin123/dsh-plugin-radar/main/assets/banner-radar.jpg" width="720" alt="DSH Plugin Radar：发现、验证与追踪插件生态">
 </p>
 
